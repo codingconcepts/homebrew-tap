@@ -1,27 +1,27 @@
 class Edg < Formula
   desc "Realistic test data generator"
   homepage "https://github.com/codingconcepts/edg-releases"
-  version "6.8.0"
+  version "6.9.0"
 
   on_macos do
     on_arm do
       url "https://github.com/codingconcepts/edg-releases/releases/download/v#{version}/edg-darwin-arm64"
-      sha256 "9a76cc884d7258dfb096597684bff30f6aaff36332ef54f706cd2d57836514ca"
+      sha256 "9cf4122c55a56279c8bbbdb219aa421588dda6110729513a0c8764ffc78dee6e"
     end
     on_intel do
       url "https://github.com/codingconcepts/edg-releases/releases/download/v#{version}/edg-darwin-amd64"
-      sha256 "b9c2807c1a81018806f64345888862efbd78454aa6d939af6df4bcc1bc310085"
+      sha256 "e8e7c514600e932c45c90779cd58bd0d68092e1dc65aefb0fed219ece90e57ad"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/codingconcepts/edg-releases/releases/download/v#{version}/edg-linux-arm64"
-      sha256 "f80129e3f417188f36718331c709a6736e5bb3c5fabdc0f3334cf9581f6d2e43"
+      sha256 "dd5f42e341d7628941bdf95e44adf070d83bf503eb95226177688b491bf2e006"
     end
     on_intel do
       url "https://github.com/codingconcepts/edg-releases/releases/download/v#{version}/edg-linux-amd64"
-      sha256 "62ee94bedcbac62ad217bad35583c044990b66062b98a9d8832903b91935083f"
+      sha256 "3e94f7371ceb94cd90d14dd552cb5c1cb236564ece466d6b3f412dfb208ee444"
     end
   end
 
